@@ -133,7 +133,7 @@
     "files": [
       {
         "name": "kasm_small_asm_board.kicad_sch",
-        "open": true,
+        "open": false,
         "window": {
           "display": 0,
           "maximized": true,
@@ -141,18 +141,6 @@
           "pos_y": 373,
           "size_x": 1920,
           "size_y": 1050
-        }
-      },
-      {
-        "name": "kasm_small_asm_board.kicad_pro",
-        "open": false,
-        "window": {
-          "display": 0,
-          "maximized": false,
-          "pos_x": 368,
-          "pos_y": 372,
-          "size_x": 941,
-          "size_y": 646
         }
       }
     ]
