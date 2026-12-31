@@ -444,6 +444,10 @@
     [
       "e673da80-b39a-41b6-b690-872cf792afb6",
       "Power"
+    ],
+    [
+      "834e165e-c790-4bea-b610-a744a20f59c0",
+      "Ethernet"
     ]
   ],
   "text_variables": {},

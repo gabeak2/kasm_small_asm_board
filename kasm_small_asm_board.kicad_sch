@@ -5,6 +5,106 @@
 	(uuid "2f66a22d-2d82-493a-9f2d-a31d0a2a9250")
 	(paper "B")
 	(lib_symbols)
+	(wire
+		(pts
+			(xy 78.74 36.83) (xy 121.92 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1108f5fc-b140-44c4-96f8-4c86bb12994b")
+	)
+	(wire
+		(pts
+			(xy 78.74 49.53) (xy 121.92 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "370c8236-3033-4ea8-80fd-f720aedf423c")
+	)
+	(wire
+		(pts
+			(xy 78.74 44.45) (xy 121.92 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45492bcc-33d9-44d9-9e87-3be09048eb0f")
+	)
+	(wire
+		(pts
+			(xy 78.74 57.15) (xy 121.92 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52b35bc5-b941-4da2-a09e-ac026fe1bddf")
+	)
+	(wire
+		(pts
+			(xy 78.74 41.91) (xy 121.92 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5de9e988-6919-4114-99c4-31fc25b7817d")
+	)
+	(wire
+		(pts
+			(xy 78.74 59.69) (xy 121.92 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "692158fc-c8b8-476c-afb2-c80bdf798f43")
+	)
+	(wire
+		(pts
+			(xy 78.74 39.37) (xy 121.92 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80e6217a-fa7f-4546-ad8c-73523ffaf569")
+	)
+	(wire
+		(pts
+			(xy 78.74 52.07) (xy 121.92 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98b94289-fc5c-4ac9-8ad3-c4d393811832")
+	)
+	(wire
+		(pts
+			(xy 78.74 54.61) (xy 121.92 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2c18608-ddee-4e89-a2e3-ddd0a4f2cd7a")
+	)
+	(wire
+		(pts
+			(xy 78.74 46.99) (xy 121.92 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fada5912-e0e9-42e2-8a71-1c4793b95f9b")
+	)
 	(sheet
 		(at 35.56 34.29)
 		(size 43.18 28.575)
@@ -43,6 +143,106 @@
 				(justify left top)
 			)
 		)
+		(pin "RMII_ETH_TXD0" output
+			(at 78.74 36.83 0)
+			(uuid "f3946772-285b-49e5-b829-d801bb0b3b30")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RMII_ETH_TXD1" output
+			(at 78.74 39.37 0)
+			(uuid "56d4e3db-a8a9-4197-b2cf-2e8db79b281a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RMII_ETH_TX_EN" output
+			(at 78.74 41.91 0)
+			(uuid "459435f5-ce6b-4dcf-bdae-59118c793c30")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RMII_ETH_RXD0" input
+			(at 78.74 44.45 0)
+			(uuid "a5950111-a5f6-48a7-8e7a-174c40d76bb7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RMII_ETH_RXD1" input
+			(at 78.74 46.99 0)
+			(uuid "b5516adf-a48a-41c3-8655-7e82392be596")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RMII_ETH_CRS_DV" input
+			(at 78.74 49.53 0)
+			(uuid "1281c458-7cc7-4eb4-8890-3aec0279b717")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RMII_ETH_REF_CLK" input
+			(at 78.74 52.07 0)
+			(uuid "b92d24d7-4fe8-4aad-9ce9-f1ffd17d60e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RMII_ETH_MDIO" bidirectional
+			(at 78.74 54.61 0)
+			(uuid "c08c6c6d-3c4b-4d56-873f-084cdfdc6c5e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RMII_ETH_MDC" output
+			(at 78.74 57.15 0)
+			(uuid "ac1fe27d-c1d9-4598-9bc8-7055d06a1134")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ETH_RST_N" output
+			(at 78.74 59.69 0)
+			(uuid "9596211a-0a7f-40b6-acc9-2c5075a6ef47")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "kasm_small_asm_board"
 				(path "/2f66a22d-2d82-493a-9f2d-a31d0a2a9250"
@@ -52,7 +252,153 @@
 		)
 	)
 	(sheet
-		(at 90.805 34.925)
+		(at 121.92 34.29)
+		(size 43.18 28.575)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "834e165e-c790-4bea-b610-a744a20f59c0")
+		(property "Sheetname" "Ethernet"
+			(at 121.92 33.5784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ethernet.kicad_sch"
+			(at 121.92 63.4496 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RMII_ETH_TXD0" input
+			(at 121.92 36.83 180)
+			(uuid "b340784e-929b-4ffe-811b-6766fb8a076a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RMII_ETH_TXD1" input
+			(at 121.92 39.37 180)
+			(uuid "089bbce4-d37c-490b-b37a-004cffb96523")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RMII_ETH_TX_EN" input
+			(at 121.92 41.91 180)
+			(uuid "9b0e00fb-ea26-4d1e-aac4-622cd3a2a999")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RMII_ETH_RXD0" output
+			(at 121.92 44.45 180)
+			(uuid "74685046-0837-4a10-a90d-c712fe82d8b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RMII_ETH_RXD1" output
+			(at 121.92 46.99 180)
+			(uuid "179e18de-8a96-4fe1-b1c1-41f069786d3c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RMII_ETH_CRS_DV" output
+			(at 121.92 49.53 180)
+			(uuid "3952c019-888a-47d1-8fb8-a127e95bd25a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RMII_ETH_REF_CLK" output
+			(at 121.92 52.07 180)
+			(uuid "9b47138e-9094-416d-b282-66efdcba31ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RMII_ETH_MDIO" bidirectional
+			(at 121.92 54.61 180)
+			(uuid "85226892-a7ac-4362-8071-7cea0773f875")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RMII_ETH_MDC" input
+			(at 121.92 57.15 180)
+			(uuid "9434198c-c6c8-4c53-952b-d7e0ccd044d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ETH_RST_N" input
+			(at 121.92 59.69 180)
+			(uuid "f37ececa-ec99-418c-8071-2addd0bdda07")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "kasm_small_asm_board"
+				(path "/2f66a22d-2d82-493a-9f2d-a31d0a2a9250"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 35.56 78.74)
 		(size 40.64 26.035)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -68,7 +414,7 @@
 		)
 		(uuid "e673da80-b39a-41b6-b690-872cf792afb6")
 		(property "Sheetname" "Power"
-			(at 90.805 34.2134 0)
+			(at 35.56 78.0284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -79,7 +425,7 @@
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 90.805 61.5446 0)
+			(at 35.56 105.3596 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
