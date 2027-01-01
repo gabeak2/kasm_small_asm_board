@@ -1,0 +1,29 @@
+(version 1)
+
+# JLCPCB limits that KiCad's Board Setup page cannot hold.
+# Source: https://jlcpcb.com/capabilities (multilayer FR4, 1oz outer copper). Re-check before ordering.
+
+(rule "JLC SMD pad to SMD pad"
+	(condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'")
+	(constraint clearance (min 0.15mm)))
+
+(rule "JLC component hole to component hole"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad'")
+	(constraint hole_to_hole (min 0.45mm)))
+
+(rule "JLC component hole to copper, outer layers"
+	(condition "A.Pad_Type == 'Through-hole'")
+	(constraint hole_clearance (min 0.28mm)))
+
+(rule "JLC component hole to copper, inner layers"
+	(layer inner)
+	(condition "A.Pad_Type == 'Through-hole'")
+	(constraint hole_clearance (min 0.3mm)))
+
+(rule "JLC component pad annular ring"
+	(condition "A.Pad_Type == 'Through-hole'")
+	(constraint annular_width (min 0.15mm)))
+
+(rule "JLC unplated hole size"
+	(condition "A.Pad_Type == 'NPTH, mechanical'")
+	(constraint hole_size (min 0.5mm)))
