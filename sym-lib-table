@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "kasm_parts")(type "KiCad")(uri "${KIPRJMOD}/kasm_parts.kicad_sym")(options "")(descr "Parts for kasm_small_asm_board"))
+)

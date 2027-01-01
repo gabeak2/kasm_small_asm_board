@@ -137,8 +137,8 @@
         "window": {
           "display": 0,
           "maximized": true,
-          "pos_x": 214,
-          "pos_y": 321,
+          "pos_x": -65,
+          "pos_y": 85,
           "size_x": 1920,
           "size_y": 1050
         }

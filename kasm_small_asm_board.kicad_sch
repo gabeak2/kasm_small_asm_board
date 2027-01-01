@@ -7,6 +7,26 @@
 	(lib_symbols)
 	(wire
 		(pts
+			(xy 210.82 83.82) (xy 210.82 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "016d292e-ecf4-43b4-9b4f-09ac4436eabf")
+	)
+	(wire
+		(pts
+			(xy 226.06 116.84) (xy 228.6 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ee45d61-513a-436b-ab47-5d16e5d4b0a8")
+	)
+	(wire
+		(pts
 			(xy 78.74 36.83) (xy 121.92 36.83)
 		)
 		(stroke
@@ -14,6 +34,66 @@
 			(type default)
 		)
 		(uuid "1108f5fc-b140-44c4-96f8-4c86bb12994b")
+	)
+	(wire
+		(pts
+			(xy 162.56 116.84) (xy 165.1 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1726842e-8a26-4c48-9878-a5db8da207ac")
+	)
+	(wire
+		(pts
+			(xy 101.6 83.82) (xy 96.52 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17d5b713-467a-4ccc-8be2-de57d79a0231")
+	)
+	(wire
+		(pts
+			(xy 269.24 83.82) (xy 274.32 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "190510c3-00d5-435a-9135-914cb82c3db7")
+	)
+	(wire
+		(pts
+			(xy 223.52 121.92) (xy 228.6 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a7c5062-edb4-4507-b71e-ca15ab2ba91c")
+	)
+	(wire
+		(pts
+			(xy 99.06 116.84) (xy 101.6 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ce40254-8957-4c9e-91e8-0cd949b6a5ba")
+	)
+	(wire
+		(pts
+			(xy 210.82 116.84) (xy 205.74 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d859ded-c99c-43dc-a481-08c8f78ed08d")
 	)
 	(wire
 		(pts
@@ -27,6 +107,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 83.82) (xy 160.02 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44a5214e-c16f-4f1d-aac2-4a6e389b3153")
+	)
+	(wire
+		(pts
 			(xy 78.74 44.45) (xy 121.92 44.45)
 		)
 		(stroke
@@ -34,6 +124,16 @@
 			(type default)
 		)
 		(uuid "45492bcc-33d9-44d9-9e87-3be09048eb0f")
+	)
+	(wire
+		(pts
+			(xy 223.52 83.82) (xy 223.52 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cce2c0b-498b-48ba-8b48-22f6656935b4")
 	)
 	(wire
 		(pts
@@ -47,6 +147,16 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 83.82) (xy 96.52 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bb51733-563c-4352-92e1-a2d07655a762")
+	)
+	(wire
+		(pts
 			(xy 78.74 41.91) (xy 121.92 41.91)
 		)
 		(stroke
@@ -54,6 +164,26 @@
 			(type default)
 		)
 		(uuid "5de9e988-6919-4114-99c4-31fc25b7817d")
+	)
+	(wire
+		(pts
+			(xy 274.32 116.84) (xy 269.24 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6038b094-df7f-4b60-b796-a539e9b0f5c5")
+	)
+	(wire
+		(pts
+			(xy 147.32 116.84) (xy 142.24 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "667aca6f-c627-419a-b60f-4a54b1df3ca1")
 	)
 	(wire
 		(pts
@@ -77,6 +207,26 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 88.9) (xy 99.06 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8dcae3fd-ee59-4f06-aae7-ac30dcf6ef12")
+	)
+	(wire
+		(pts
+			(xy 205.74 83.82) (xy 210.82 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8df77237-9d1e-4de6-bba2-0f2732f1b531")
+	)
+	(wire
+		(pts
 			(xy 78.74 52.07) (xy 121.92 52.07)
 		)
 		(stroke
@@ -84,6 +234,66 @@
 			(type default)
 		)
 		(uuid "98b94289-fc5c-4ac9-8ad3-c4d393811832")
+	)
+	(wire
+		(pts
+			(xy 162.56 88.9) (xy 162.56 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9beb65c7-4917-4254-a292-e3769ddc8de1")
+	)
+	(wire
+		(pts
+			(xy 99.06 88.9) (xy 99.06 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e0cafee-6cf6-4dd5-b6b2-e1893e7107da")
+	)
+	(wire
+		(pts
+			(xy 160.02 121.92) (xy 165.1 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa08b894-1ecf-4b9c-8c77-e895319a8e58")
+	)
+	(wire
+		(pts
+			(xy 228.6 83.82) (xy 223.52 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af18277b-4fd1-48df-b54e-96f16b8c8386")
+	)
+	(wire
+		(pts
+			(xy 226.06 88.9) (xy 226.06 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0f62f70-13ba-4412-bee8-1407cb741592")
+	)
+	(wire
+		(pts
+			(xy 147.32 83.82) (xy 147.32 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b994ef16-aa6c-4b11-b567-060de1700ade")
 	)
 	(wire
 		(pts
@@ -97,6 +307,66 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 83.82) (xy 147.32 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c73110e4-d63f-429a-85b9-af73766a40bb")
+	)
+	(wire
+		(pts
+			(xy 228.6 88.9) (xy 226.06 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca3cda6b-5757-4d58-adea-e6a92d2480aa")
+	)
+	(wire
+		(pts
+			(xy 96.52 121.92) (xy 101.6 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df70b9f0-dc18-40ed-a0e0-7a7fc0696898")
+	)
+	(wire
+		(pts
+			(xy 274.32 83.82) (xy 274.32 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e45ce03d-dc80-4ff8-8ab0-e6e2d2b3854a")
+	)
+	(wire
+		(pts
+			(xy 165.1 88.9) (xy 162.56 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f45fc26c-f8bb-424e-9b21-ab528e23b289")
+	)
+	(wire
+		(pts
+			(xy 165.1 83.82) (xy 160.02 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fac9af8b-2b4c-4ca1-b0f0-4c9682574f5c")
+	)
+	(wire
+		(pts
 			(xy 78.74 46.99) (xy 121.92 46.99)
 		)
 		(stroke
@@ -104,6 +374,314 @@
 			(type default)
 		)
 		(uuid "fada5912-e0e9-42e2-8a71-1c4793b95f9b")
+	)
+	(sheet
+		(at 165.1 78.74)
+		(size 40.64 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "157f4a71-da8b-43ad-b615-4e4808d7a0c7")
+		(property "Sheetname" "1V8 Bank B"
+			(at 165.1 78.0284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "actuator_1v8.kicad_sch"
+			(at 165.1 99.6446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "EN" input
+			(at 165.1 83.82 180)
+			(uuid "2199d761-64a6-48aa-ab8c-fbe903423c69")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PGOOD" output
+			(at 165.1 88.9 180)
+			(uuid "0f89fce4-a35b-44e4-8d76-b7c202b7b481")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1V8_OUT" output
+			(at 205.74 83.82 0)
+			(uuid "c4550c15-15bb-422c-8e05-cc1ebd8cf21c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "kasm_small_asm_board"
+				(path "/2f66a22d-2d82-493a-9f2d-a31d0a2a9250"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 228.6 111.76)
+		(size 40.64 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "536f9af7-4472-48af-895e-f08ffff78737")
+		(property "Sheetname" "Actuator Bank C"
+			(at 228.6 111.0484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "actuator_bank.kicad_sch"
+			(at 228.6 140.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "1V8_PGOOD" input
+			(at 228.6 116.84 180)
+			(uuid "8e1a9806-69cd-4d6f-b4f4-061440248af7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1V8_EN" output
+			(at 228.6 121.92 180)
+			(uuid "ce0b8988-a113-4e14-aecb-814779c85cdb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1V8_IN" input
+			(at 269.24 116.84 0)
+			(uuid "967ef845-52eb-4415-812b-e366dacc3400")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HOST_SCK" input
+			(at 228.6 127 180)
+			(uuid "b8749e72-4b1f-4994-a3a4-7e2c53aa066a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HOST_MOSI" input
+			(at 228.6 129.54 180)
+			(uuid "91c438be-f2ca-44a0-a348-70f9bdb71a16")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HOST_MISO" output
+			(at 228.6 132.08 180)
+			(uuid "a288edf7-bdac-4d8b-8bc9-917a362bb29e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HOST_NSS" input
+			(at 228.6 134.62 180)
+			(uuid "11c21ba9-4f7e-47e7-bed0-18dd9d20e3c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "kasm_small_asm_board"
+				(path "/2f66a22d-2d82-493a-9f2d-a31d0a2a9250"
+					(page "30")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 165.1 111.76)
+		(size 40.64 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5377bf8a-7111-4f09-beea-7b534d4ca85d")
+		(property "Sheetname" "Actuator Bank B"
+			(at 165.1 111.0484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "actuator_bank.kicad_sch"
+			(at 165.1 140.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "1V8_PGOOD" input
+			(at 165.1 116.84 180)
+			(uuid "a5d818ff-ad6f-4c09-b086-c0675912ac69")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1V8_EN" output
+			(at 165.1 121.92 180)
+			(uuid "c2ae5378-c73f-41b9-b74b-aecdf85bc73f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1V8_IN" input
+			(at 205.74 116.84 0)
+			(uuid "d2dc4466-a29b-4ae9-9bb1-365901ca84b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HOST_SCK" input
+			(at 165.1 127 180)
+			(uuid "8ca63e19-5f17-4a92-8992-536ffb70042b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HOST_MOSI" input
+			(at 165.1 129.54 180)
+			(uuid "0669b04d-3477-4be3-b22c-435e54cb9fc9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HOST_MISO" output
+			(at 165.1 132.08 180)
+			(uuid "7a72c3b5-580f-4a28-a5c0-587bddbb2421")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HOST_NSS" input
+			(at 165.1 134.62 180)
+			(uuid "c503f2e2-57cf-4535-b58b-6780f5b72ab1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "kasm_small_asm_board"
+				(path "/2f66a22d-2d82-493a-9f2d-a31d0a2a9250"
+					(page "20")
+				)
+			)
+		)
 	)
 	(sheet
 		(at 35.56 34.29)
@@ -398,6 +976,198 @@
 		)
 	)
 	(sheet
+		(at 101.6 111.76)
+		(size 40.64 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9e401a9b-f01d-4bde-be56-9ab619f6ce6c")
+		(property "Sheetname" "Actuator Bank A"
+			(at 101.6 111.0484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "actuator_bank.kicad_sch"
+			(at 101.6 140.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "1V8_PGOOD" input
+			(at 101.6 116.84 180)
+			(uuid "e925fa7c-4630-4245-9571-21a5eaae5c93")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1V8_EN" output
+			(at 101.6 121.92 180)
+			(uuid "989f0ee9-a3ee-4895-8216-d08aeaf5eee2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1V8_IN" input
+			(at 142.24 116.84 0)
+			(uuid "5b23fedf-888f-485d-9f92-a5efab9810ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HOST_SCK" input
+			(at 101.6 127 180)
+			(uuid "b5623a33-dd70-4be0-9b56-fbbf06c94fb8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HOST_MOSI" input
+			(at 101.6 129.54 180)
+			(uuid "cf105ee7-fdc4-4ea1-86ec-b211332fddd2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HOST_MISO" output
+			(at 101.6 132.08 180)
+			(uuid "68183978-7f0d-4852-bf72-f890515a8e5f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HOST_NSS" input
+			(at 101.6 134.62 180)
+			(uuid "64f48765-80dd-493d-a944-cf8fa8cabdb6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "kasm_small_asm_board"
+				(path "/2f66a22d-2d82-493a-9f2d-a31d0a2a9250"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 228.6 78.74)
+		(size 40.64 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c145c8e6-e134-4694-b7bd-d58173717dc7")
+		(property "Sheetname" "1V8 Bank C"
+			(at 228.6 78.0284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "actuator_1v8.kicad_sch"
+			(at 228.6 99.6446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "EN" input
+			(at 228.6 83.82 180)
+			(uuid "26207d02-172a-4c51-a2c2-85e053fe6a44")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PGOOD" output
+			(at 228.6 88.9 180)
+			(uuid "30b80846-3639-49da-98a7-81e871caabbd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1V8_OUT" output
+			(at 269.24 83.82 0)
+			(uuid "b0b6f24e-f21e-4784-8216-fbd3554e1fc4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "kasm_small_asm_board"
+				(path "/2f66a22d-2d82-493a-9f2d-a31d0a2a9250"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 35.56 78.74)
 		(size 40.64 26.035)
 		(exclude_from_sim no)
@@ -439,6 +1209,82 @@
 			(project "kasm_small_asm_board"
 				(path "/2f66a22d-2d82-493a-9f2d-a31d0a2a9250"
 					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 78.74)
+		(size 40.64 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e80da585-45c1-4344-bf76-7778b396186f")
+		(property "Sheetname" "1V8 Bank A"
+			(at 101.6 78.0284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "actuator_1v8.kicad_sch"
+			(at 101.6 99.6446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "EN" input
+			(at 101.6 83.82 180)
+			(uuid "68d873ac-700e-49fd-be02-795f9935cb63")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PGOOD" output
+			(at 101.6 88.9 180)
+			(uuid "42071750-5552-4b4d-bf96-79ec86434970")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1V8_OUT" output
+			(at 142.24 83.82 0)
+			(uuid "8e0e55d0-e05d-41d0-bdde-ebd407c94652")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "kasm_small_asm_board"
+				(path "/2f66a22d-2d82-493a-9f2d-a31d0a2a9250"
+					(page "5")
 				)
 			)
 		)
