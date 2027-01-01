@@ -18,7 +18,7 @@ Schematic style
 - The 100nF supply bank may stay as a bank on the power rail.
 
 Footprints (checked against maker drawings 2027-01-01)
-- OK: SMB jack, HR911105A, DB25 holes, SWD header, ASTX-H11, LAN8742A pad size. Inductors only by body size.
+- OK: SMB jack, HR911105A, SWD header, ASTX-H11, LAN8742A pad size. Inductors only by body size.
 - Corrected copies in `kasm_parts.pretty`: screw terminal (1.5mm holes, maker drawing) and the TPSM8632x module (KiCad's has 12 unplated 0.2mm holes in the power pads, removed; add plated vias in layout).
 - Ethernet PHY is LAN8742Ai-CZ (C621425, -40 to +85C), because the telescope runs at -6 to +8C.
 
@@ -62,13 +62,12 @@ Current-sense ADC (14+ bits needed). Loop: about 500Hz bandwidth, 12-15kHz contr
 - INA181 in SC-70 (DCK) is numbered differently from SOT-23. Use the project symbol kasm_parts:INA181xDCK, NOT KiCad's Amplifier_Current:INA181.
 - The old test board used 50 mOhm + INA181A3 (5 mV/mA), limited to about 11 bits at 5kHz by amplifier noise.
 
-Layout plan: no size limit yet (development board). Each actuator bank (MCU, 1V8 supply, 24 channels, ADCs, 2x DB25) must be one self-contained block, laid out once and cloned for the other two. Keep everything a bank needs inside `actuator_bank.kicad_sch`.
+Layout plan: no size limit yet (development board). Each actuator bank (MCU, 1V8 supply, 24 channels, ADCs, IDC header) must be one self-contained block, laid out once and cloned for the other two. Banks stack along the left edge with all actuator headers on that edge; power, main MCU, Ethernet and sensors on the right, SMB jacks on the right edge. Keep everything a bank needs inside `actuator_bank.kicad_sch`.
 
 Actuator sheets
 - `actuator_bank.kicad_sch` is used 3 times (A, B, C), and holds `actuator_channel.kicad_sch` 24 times and `actuator_1v8.kicad_sch` once. Editing either changes every copy.
 - References: bank digit + channel + part, e.g. U2071 = bank B, channel 07, part 1. Bank-level parts are 19xx, 29xx, 39xx.
-- Connectors: two DB25 female (C77838) per bank, 12 actuators each. Actuator n uses pins n and n+13. Pin 13 spare, shell to GND.
-- The DB25 footprint matches the datasheet hole pattern, but its board-edge line is 7.70mm from the pins and the datasheet shows 8.10mm. Check at layout.
+- Connector: one vertical 2x25 2.54mm IDC box header with latches (C9044) per bank. Actuator n uses pins 2n-1 (A) and 2n (B), neighbouring ribbon wires. Pins 49 and 50 spare. Keep 28AWG ribbon to about 1m. Maker drawing not available; footprint is KiCad's standard latched type.
 - Main MCU link: shared SPI3 bus, main MCU is master. U1: SCK PC10, MISO PC11, MOSI PC12 (33 ohm at the source on SCK and MOSI), chip selects PD0 (A), PD1 (B), PD2 (C).
 - Firmware: enable the internal pull-up on PA15 (NSS) of each actuator MCU, and drive MISO only while selected.
 - CSA stays for this revision, so on-chip and external ADCs can be compared on the same signal.
