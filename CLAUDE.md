@@ -63,6 +63,9 @@ Current-sense ADC (14+ bits needed). Loop: about 500Hz bandwidth, 12-15kHz contr
 - The old test board used 50 mOhm + INA181A3 (5 mV/mA), limited to about 11 bits at 5kHz by amplifier noise.
 
 Layout plan: no size limit yet (development board). Each actuator bank (MCU, 1V8 supply, 24 channels, ADCs, IDC header) must be one self-contained block, laid out once and cloned for the other two. Banks stack along the left edge with all actuator headers on that edge; power, main MCU, Ethernet and sensors on the right, SMB jacks on the right edge. Keep everything a bank needs inside `actuator_bank.kicad_sch`.
+- Floorplan agreed 2027-01-01: 160 x 300mm, all connectors on the top face. Banks A, B, C at x 1.5 to 91.5mm, 95mm pitch. Inside a bank, left to right: header, two columns of 12 channels (1-12, 13-24), ADCs, then MCU above the 1V8 supply.
+- Right side, top to bottom: 48V input and power, Ethernet, then main MCU (left) beside the 10 coils (right edge). 12V strip between the banks and the right side. Sensor cables leave opposite the actuator ribbons (agreed).
+- Ideas for shrinking later: main MCU between two groups of 5 coils (saves about 25mm width, but brings coils near a bank's 1V8 supply); headers without latches (saves about 30mm height).
 
 Actuator sheets
 - `actuator_bank.kicad_sch` is used 3 times (A, B, C), and holds `actuator_channel.kicad_sch` 24 times and `actuator_1v8.kicad_sch` once. Editing either changes every copy.
