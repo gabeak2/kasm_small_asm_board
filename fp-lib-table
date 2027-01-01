@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "kasm_parts")(type "KiCad")(uri "${KIPRJMOD}/kasm_parts.pretty")(options "")(descr "Corrected footprints for kasm_small_asm_board"))
+)

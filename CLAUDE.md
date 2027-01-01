@@ -17,15 +17,22 @@ Schematic style
 - Net labels are fine as net names on wires, and for links where a wire would cross the whole sheet.
 - The 100nF supply bank may stay as a bank on the power rail.
 
+Footprints (checked against maker drawings 2027-01-01)
+- OK: SMB jack, HR911105A, DB25 holes, SWD header, ASTX-H11, LAN8742A pad size. Inductors only by body size.
+- Corrected copies in `kasm_parts.pretty`: screw terminal (1.5mm holes, maker drawing) and the TPSM8632x module (KiCad's has 12 unplated 0.2mm holes in the power pads, removed; add plated vias in layout).
+- LAN8742A-CZ is a 0 to 70C part. Use LAN8742Ai-CZ (-40 to +85C) for anything that must run at the telescope (-6 to +8C).
+
 Layout
 - One solid ground plane, no split. Keep the TDC area away from switchers and actuator current paths.
 - SiC461 AGND joins GND at one point only (NT1).
 
 ## Architecture
 
+48V input (top of `power.kicad_sch`, generic until the backplane is defined): 5.08mm screw terminal, 4A slow fuse, IRFR5410 reverse-polarity FET, SMCJ48A clamp. Worst-case input about 1.3A at 48V (estimate). SiC461 absolute maximum is 66V and the clamp can reach 77V at full surge current, so it only covers small spikes. Not hot-swap protection; the backplane version needs that.
+
 Power (`power.kicad_sch`): 48V -> SiC461 -> 12.2V bus, then
 - 5.0V: TPSM863257. Feeds the two LDOs; also available for 5V analog parts.
-- +3V3_TDC: TPS7A2033 LDO from 5V. TDC7200s (8 max), 8 coil oscillators in total (4 sensor/reference pairs), flip-flops and TCXO all share it. Budget 130mA.
+- +3V3_TDC: TPS7A2033 LDO from 5V. TDC7200s (10), 10 coil oscillators (5 sensor/reference pairs), flip-flops, clock buffers and TCXO all share it. Budget about 190mA.
 - +3.3V: TPSM863253, 3A. MCU digital supply and Ethernet.
 - +3V3_A: TPS7A2033 LDO from 5V. VDDA and ADC references for the actuator MCUs only.
 - Order: 5V, +3V3_TDC, +3.3V, +3V3_A. TDC inputs must not be driven before their supply is up; STM32 VDDA must not lead VDD.
@@ -35,8 +42,19 @@ TDC / eddy-current sensors
 - Reference design: ../tdc7200_LDC_eval_board (also has a To-Do list of fixes on its root sheet).
 - Each coil oscillator gets its own ferrite + local caps off +3V3_TDC, so channels do not couple or lock through the supply.
 - Tank capacitors: C0G only.
+- DRAWN: 10 coils = 5 sensor/reference pairs, on `main_mcu.kicad_sch`. Pairs 1-4 use the eval-board oscillator (`tdc_coil_floating.kicad_sch`), pair 5 the new grounded-coil one (`tdc_coil_grounded.kicad_sch`), to compare them. References 4cc1...: coils 01-05 = S1-S5, 06-10 = R1-R5; shared clock parts are 49xx.
+- SMB jacks (C5250064). On pairs 1-4 THE SMB SHELL IS LIVE (gate input): never ground it. On pair 5 the shell is GND. Jack footprint checked against the maker's drawing.
+- Gating: a timer counts oscillator edges and raises START_GATE, then STOP_GATE, in hardware. Group 1 = S1 R1 S2 R2, group 2 = S3 R3 S4 R4, taking turns on TIM1, TIM3, TIM4, TIM8 (group 1 clocks CH1, group 2 CH2; START = CH3, STOP = CH4). Hold the idle group in clear. 250us per group gives 2000 samples/s.
+  Pair 5 has its own timers: S5 = TIM2 (clock CH1, START CH3, STOP CH4). R5 = TIM15 (clock CH2, START CH1, STOP CH1N). CH1N is the inverse of CH1, so release STOP_CLR_R5_N only after START_GATE is high.
+- Pair 5 can read an NTC over the same coax: at the sensor, 10k NTC in parallel with 47-100nF C0G, between the coil's cold end and the shield. Read on PA4 (S5) and PA5 (R5), ratiometric to VDDA: (10k+NTC)/(20k+NTC). Works without an NTC too (reads 1/2). Pairs 1-4 have none; the old NTCs were not much use.
+- SPI: sensors on SPI1, references on SPI4, so a pair can be read at the same time.
+- 16MHz clock: ASTX-H11 TCXO (C2007320, 469 in stock; the old ECS part has none) into two CDCLVC1106 buffers.
+- +3V3_TDC load is now about 190mA (estimate) of the LDO's 300mA.
+- Old firmware: ../../projects/pico_tdc7200. PIO counts N oscillator cycles (7000 by default = 1.4ms), gates change on the falling edge, START_GATE may stay high until after STOP (avoids the double-start race). The timer plan above does the same. 250us slots mean N of about 1000.
+- Grounded oscillator is from an ideal model only (2uH, Q 40, 2ns gates), NOT bench tested. Cable is about 6 inches (about 15pF). Cable capacitance tunes it by roughly -950ppm per pF, so match sensor and reference cables.
+- Position sensor spec (REQ-3-KASM-008): <10nm rms over 10Hz, range >200um, >2000 samples/s, drift <20nm/K (tbd).
 
-Current-sense ADC (14+ bits needed). Loop: 1kHz bandwidth or less, digital control at 12-15kHz
+Current-sense ADC (14+ bits needed). Loop: about 500Hz bandwidth, 12-15kHz control (see "KASM L3 requirements" below)
 - Drawn: 200 mOhm 1206 shunt + INA181A1 (20x) = 4 mV/mA around 1.5V, then 1k + 47nF. +-300mA = 0.3V to 2.7V.
 - REF2030 per bank gives VREF+ (3.0V) and VMID (1.5V, biases every INA181). Keep the STM32 VREFBUF disabled.
 - On-chip ADCs run single-ended with averaging (not enough pins for 24 differential inputs).
@@ -49,7 +67,23 @@ Actuator sheets
 - References: bank digit + channel + part, e.g. U2071 = bank B, channel 07, part 1. Bank-level parts are 19xx, 29xx, 39xx.
 - Connectors: two DB25 female (C77838) per bank, 12 actuators each. Actuator n uses pins n and n+13. Pin 13 spare, shell to GND.
 - The DB25 footprint matches the datasheet hole pattern, but its board-edge line is 7.70mm from the pins and the datasheet shows 8.10mm. Check at layout.
-- HOST_* SPI pins (main MCU link) are not connected on the root sheet yet.
+- Main MCU link: shared SPI3 bus, main MCU is master. U1: SCK PC10, MISO PC11, MOSI PC12 (33 ohm at the source on SCK and MOSI), chip selects PD0 (A), PD1 (B), PD2 (C).
+- Firmware: enable the internal pull-up on PA15 (NSS) of each actuator MCU, and drive MISO only while selected.
+- CSA stays for this revision, so on-chip and external ADCs can be compared on the same signal.
+
+Actuator load (TNO variable reluctance actuators). Full +-300mA is required.
+- Model: 2.7 ohm + (17mH || 220 ohm), in parallel with a 95mH + 140 ohm + 47nF series branch (resonance 2.38kHz).
+- 300mA steady needs about 0.95V (1.36V with hot coil and 0.5 ohm of cable), so 1.8V and the 200 mOhm shunt are enough. Maximum is about 566mA.
+- Inductance limits speed: at 1.8V a full +-300mA sine only works up to about 47Hz, and 0 to 300mA takes about 4ms. A higher rail is the only real fix.
+- Keep 1.8V (proposed 2027-01-01): at 1kHz it still drives about 18mA peak around zero, 4 to 8mA on top of a 300mA hold. Seeing only needs tens of nm per ms. A higher rail adds loss in the 220 ohm branch (V squared).
+
+KASM L3 requirements that drive this board (Notion "KASM L3 Requirements Database", read 2027-01-01; it changes, so re-check)
+- 026: transfer function -3dB bandwidth >= 1kHz. 027: update rate >= 2kHz. 040: command latency < 200us. 041: jitter +-50us.
+- 022: stroke > 30um peak-to-valley, goal 50um. 031: position resolution < 3nm (about 13.3 to 14 bits of stroke).
+- 504: report applied actuator values at the command rate. 200: < 100W into the dome, whole KASM. 413: vacuum compatible if left in place during recoating.
+- Engineering target is about 500Hz, not 1kHz: the actuators have resonances at about 2.5kHz and below. The engineers have flagged this to the scientists; 026 itself still says 1kHz.
+- Current loop: 12-15kHz control is enough for 500Hz with either ADC. Modelled -3dB is about 0.85kHz at 15kHz (on-chip ADC). If 1kHz comes back: 30kHz with the on-chip ADC gives about 1.6kHz.
+- 411 (15 clustered actuators): ignore for now, it predates the current architecture (user, 2027-01-01).
 
 Actuator driver: DRV8838, PH/EN control (decided). LCSC C86667 had zero stock on 2027-01-01, so the user will have JLCPCB order them. This is an agreed exception to the stock rule. 72 per board, 720 for 10 boards plus spares. They must be in the JLCPCB parts library before the assembly order is placed.
 
