@@ -5774,7 +5774,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LAN8742A-CZ"
+		(property "Value" "LAN8742Ai-CZ"
 			(at 156.21 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5819,7 +5819,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C621424"
+		(property "LCSC" "C621425"
 			(at 152.4 127 0)
 			(hide yes)
 			(show_name no)

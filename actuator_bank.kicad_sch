@@ -7236,6 +7236,18 @@
 			(embedded_fonts no)
 		)
 	)
+(sheet (at 487.68 33.02) (size 30.48 15.24) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) (uuid "0876f555-a864-4a9b-b86d-af9c1d8928eb")
+(property "Sheetname" "1V8 supply" (at 487.68 32.3084 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left bottom)))
+(property "Sheetfile" "actuator_1v8.kicad_sch" (at 487.68 48.8446 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left top)))
+(pin "EN" input (at 487.68 38.10 180) (uuid "8c258ec9-baf0-4035-91a4-38d2567b7733") (effects (font (size 1.27 1.27)) (justify left)))
+(pin "PGOOD" output (at 487.68 40.64 180) (uuid "1c8fba18-6c17-49d1-a54c-12c282c97844") (effects (font (size 1.27 1.27)) (justify left)))
+(pin "1V8_OUT" output (at 518.16 40.64 0) (uuid "d15c8173-f452-454d-9c2b-8fb04ad6cf80") (effects (font (size 1.27 1.27)) (justify right)))
+(instances (project "kasm_small_asm_board" (path "/2f66a22d-2d82-493a-9f2d-a31d0a2a9250/9e401a9b-f01d-4bde-be56-9ab619f6ce6c" (page "10.50")) (path "/2f66a22d-2d82-493a-9f2d-a31d0a2a9250/5377bf8a-7111-4f09-beea-7b534d4ca85d" (page "20.50")) (path "/2f66a22d-2d82-493a-9f2d-a31d0a2a9250/536f9af7-4472-48af-895e-f08ffff78737" (page "30.50")))))
+(wire (pts (xy 487.68 38.1) (xy 485.14 38.1)) (stroke (width 0) (type default)) (uuid "2a883025-a97f-44e1-85ce-c6c2a8fb1eda"))
+(label "1V8_EN" (at 485.14 38.1 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "9bbe98a3-2c18-4b3d-b1fc-5b838831f510"))
+(wire (pts (xy 487.68 40.64) (xy 485.14 40.64)) (stroke (width 0) (type default)) (uuid "693c1998-d814-469c-ac66-f7189b81fc9c"))
+(label "1V8_PGOOD" (at 485.14 40.64 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "c385d2a4-2898-4cd0-9187-cfe1cb657e69"))
+
 	(text "REF2030: 3.0V reference for the on-chip ADCs (VREF+) and a 1.5V\nmidpoint (VMID) that biases all 24 current-sense amplifiers.\nKeep the STM32 internal VREFBUF disabled."
 		(exclude_from_sim no)
 		(at 25.4 111.76 0)
@@ -7554,7 +7566,7 @@
 		(uuid "aa78fe5d-0919-4295-bc7b-0a8acdf6d651")
 	)
 	(junction
-		(at 497.84 40.64)
+		(at 525.78 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ae821ba0-78be-4a17-a4ce-da7ef95a05be")
@@ -10687,7 +10699,7 @@
 	)
 	(wire
 		(pts
-			(xy 490.22 40.64) (xy 497.84 40.64)
+			(xy 518.16 40.64) (xy 525.78 40.64)
 		)
 		(stroke
 			(width 0)
@@ -12727,7 +12739,7 @@
 	)
 	(wire
 		(pts
-			(xy 497.84 40.64) (xy 505.46 40.64)
+			(xy 525.78 40.64) (xy 533.40 40.64)
 		)
 		(stroke
 			(width 0)
@@ -13535,7 +13547,7 @@
 		)
 		(uuid "072bf1cd-87e3-4840-b217-b662d8ad3d4f")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 342.9 215.9 180)
 		(effects
 			(font
@@ -13655,7 +13667,7 @@
 		)
 		(uuid "0f6a8f47-43fd-4eb2-9ab5-fc0b38c00a91")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 459.74 160.02 180)
 		(effects
 			(font
@@ -13765,7 +13777,7 @@
 		)
 		(uuid "14f66ad7-d935-4748-aac8-0d14f4a84514")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 401.32 104.14 180)
 		(effects
 			(font
@@ -13975,7 +13987,7 @@
 		)
 		(uuid "200d41ae-65b9-46c3-9f2a-2e0110d2fbfe")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 342.9 76.2 180)
 		(effects
 			(font
@@ -14165,7 +14177,7 @@
 		)
 		(uuid "2a060ed6-c1a6-4fe1-9ef9-2e9cdb2d0a3f")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 401.32 215.9 180)
 		(effects
 			(font
@@ -14765,7 +14777,7 @@
 		)
 		(uuid "546c6ab5-0abc-4441-a2fb-694a2ec9ebc4")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 459.74 132.08 180)
 		(effects
 			(font
@@ -14955,7 +14967,7 @@
 		)
 		(uuid "61e3b352-1634-4253-9fe4-6b523457e460")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 518.16 76.2 180)
 		(effects
 			(font
@@ -14985,7 +14997,7 @@
 		)
 		(uuid "64efeb8a-fad6-4b43-a75f-5073f50c8f2d")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 459.74 215.9 180)
 		(effects
 			(font
@@ -15375,7 +15387,7 @@
 		)
 		(uuid "7fe6bc87-cff5-41fd-9d15-2a113bae5975")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 401.32 132.08 180)
 		(effects
 			(font
@@ -15385,7 +15397,7 @@
 		)
 		(uuid "7ffa879c-5e87-43e8-9c20-7796d08fb726")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 342.9 104.14 180)
 		(effects
 			(font
@@ -15515,7 +15527,7 @@
 		)
 		(uuid "88abc1ee-ef1a-467a-bb6f-bf717d5f9fb8")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 459.74 76.2 180)
 		(effects
 			(font
@@ -15745,7 +15757,7 @@
 		)
 		(uuid "9427568d-7b5e-4e55-bf38-b72eb6a5a752")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 342.9 160.02 180)
 		(effects
 			(font
@@ -15775,7 +15787,7 @@
 		)
 		(uuid "99a3f0f6-1837-4168-a4e8-97230be8d749")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 401.32 187.96 180)
 		(effects
 			(font
@@ -15815,7 +15827,7 @@
 		)
 		(uuid "9c8fe70b-221b-47b7-bda0-da55a2bd55fa")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 401.32 76.2 180)
 		(effects
 			(font
@@ -15845,7 +15857,7 @@
 		)
 		(uuid "9da36c72-d0cd-4764-8b78-fa48a0427059")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 518.16 160.02 180)
 		(effects
 			(font
@@ -15855,7 +15867,7 @@
 		)
 		(uuid "9ef02350-218f-4e86-9cc4-83d9588b5206")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 342.9 187.96 180)
 		(effects
 			(font
@@ -15915,7 +15927,7 @@
 		)
 		(uuid "a1667f4e-7b44-440d-9735-a1cca8bf2ff6")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 342.9 132.08 180)
 		(effects
 			(font
@@ -15955,7 +15967,7 @@
 		)
 		(uuid "a36eaa33-f5a9-44bd-b860-c4823bd8f6ee")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 401.32 160.02 180)
 		(effects
 			(font
@@ -15965,7 +15977,7 @@
 		)
 		(uuid "a3cef117-7571-4d61-bfa9-5cf18bdd1d23")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 459.74 187.96 180)
 		(effects
 			(font
@@ -15995,7 +16007,7 @@
 		)
 		(uuid "a51baa7f-4749-4b60-8447-6f2d2b3dfa1b")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 518.16 104.14 180)
 		(effects
 			(font
@@ -16155,7 +16167,7 @@
 		)
 		(uuid "acfa9ada-c654-4304-95f1-4e4a5cf04612")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 518.16 187.96 180)
 		(effects
 			(font
@@ -16395,7 +16407,7 @@
 		)
 		(uuid "ba6d4852-b271-4058-b6bd-5580287617a1")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 459.74 104.14 180)
 		(effects
 			(font
@@ -16475,8 +16487,8 @@
 		)
 		(uuid "be8ac94b-11fb-41aa-8589-764486a35acd")
 	)
-	(label "1V8_IN"
-		(at 505.46 40.64 0)
+	(label "1V8"
+		(at 533.40 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17115,7 +17127,7 @@
 		)
 		(uuid "e08810ad-673d-4d70-9606-e08918625cae")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 518.16 132.08 180)
 		(effects
 			(font
@@ -17125,7 +17137,7 @@
 		)
 		(uuid "e08839c8-303f-44c1-ac21-4b5da250059e")
 	)
-	(label "1V8_IN"
+	(label "1V8"
 		(at 518.16 215.9 180)
 		(effects
 			(font
@@ -17465,17 +17477,7 @@
 		)
 		(uuid "fee3f466-9c5b-4317-a99b-e79aed649595")
 	)
-	(hierarchical_label "1V8_IN"
-		(shape input)
-		(at 490.22 40.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0d0b916a-a51b-468b-96d2-971f882498d3")
-	)
+	
 	(hierarchical_label "HOST_NSS"
 		(shape input)
 		(at 234.95 101.6 0)
@@ -17487,28 +17489,8 @@
 		)
 		(uuid "285a9e4f-9058-4270-b8c2-61bdefa00193")
 	)
-	(hierarchical_label "1V8_EN"
-		(shape output)
-		(at 153.67 185.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "842950da-f693-42e7-b553-f4400b501a9c")
-	)
-	(hierarchical_label "1V8_PGOOD"
-		(shape input)
-		(at 153.67 187.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c21037ed-2ff6-4a34-9da5-3d0a8683cb66")
-	)
+	(label "1V8_EN" (at 153.67 185.42 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "bc956679-62c0-4c8b-8516-4fa8a34b6cc9"))
+	(label "1V8_PGOOD" (at 153.67 187.96 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a09ab18f-351a-4eef-9a52-c3fa03772a9e"))
 	(hierarchical_label "HOST_MISO"
 		(shape output)
 		(at 234.95 177.8 0)
@@ -26506,7 +26488,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 497.84 40.64 0)
+		(at 525.78 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26516,7 +26498,7 @@
 		(dnp no)
 		(uuid "e66319dc-7efb-45f6-89db-f2d8c302cace")
 		(property "Reference" "#FLG1902"
-			(at 497.84 40.64 0)
+			(at 525.78 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26527,7 +26509,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 497.84 35.56 0)
+			(at 525.78 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26537,7 +26519,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 497.84 40.64 0)
+			(at 525.78 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26548,7 +26530,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 497.84 40.64 0)
+			(at 525.78 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26559,7 +26541,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 497.84 40.64 0)
+			(at 525.78 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
