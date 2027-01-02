@@ -6092,10 +6092,6 @@
 		(uuid "21cfea43-b313-4f4d-beb8-b83615b07e96")
 	)
 	(no_connect
-		(at 176.53 205.74)
-		(uuid "3ddb933a-187b-4256-a604-2a28f00bfdf5")
-	)
-	(no_connect
 		(at 176.53 185.42)
 		(uuid "3fc69fba-571a-4a99-8365-f345624bab4b")
 	)
@@ -6148,14 +6144,6 @@
 		(uuid "866bd727-d2b8-40c8-bc19-e1de27038ddf")
 	)
 	(no_connect
-		(at 176.53 213.36)
-		(uuid "8c3be1ce-818e-4439-86b8-e752a3a8369f")
-	)
-	(no_connect
-		(at 176.53 215.9)
-		(uuid "949edaac-4d0f-42fa-a4ef-38304da8030b")
-	)
-	(no_connect
 		(at 176.53 187.96)
 		(uuid "b61b5439-736f-4552-8427-5a027927a6a6")
 	)
@@ -6166,10 +6154,6 @@
 	(no_connect
 		(at 176.53 142.24)
 		(uuid "e671690f-cbaf-437c-8a98-195b5064841d")
-	)
-	(no_connect
-		(at 176.53 220.98)
-		(uuid "e72283a8-5a48-44b9-8e1d-57a5b380522e")
 	)
 	(no_connect
 		(at 370.84 163.83)
@@ -12620,6 +12604,101 @@
 			(justify left)
 		)
 		(uuid "fa996358-f609-4286-8afe-74d39ae7d9b7")
+	)
+	(wire
+		(pts
+			(xy 176.53 205.74) (xy 196.85 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9401a69-cdd3-4861-b1f5-6ff38ce2f4eb")
+	)
+	(hierarchical_label "BANK_BOOT0"
+		(shape output)
+		(at 196.85 205.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aaca0837-6c0c-4ab2-a541-c98a0de972a1")
+	)
+	(wire
+		(pts
+			(xy 176.53 213.36) (xy 196.85 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63dddf07-5285-493e-b16e-fff0884c2562")
+	)
+	(hierarchical_label "BANK_RST_A_N"
+		(shape output)
+		(at 196.85 213.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "78f7a79e-86e6-46a9-9f62-7a401731991d")
+	)
+	(wire
+		(pts
+			(xy 176.53 215.9) (xy 196.85 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb3744fb-6851-49ce-a389-669488d797b6")
+	)
+	(hierarchical_label "BANK_RST_B_N"
+		(shape output)
+		(at 196.85 215.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5ccd50e4-7804-4e9b-97ec-75ad4a0e49ce")
+	)
+	(wire
+		(pts
+			(xy 176.53 220.98) (xy 196.85 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20d45d4d-8efa-447e-a3dc-eecf321a537e")
+	)
+	(hierarchical_label "BANK_RST_C_N"
+		(shape output)
+		(at 196.85 220.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "160fd6df-43fc-4c16-9b55-f6db78c54b46")
+	)
+	(text "BANK_RST_x_N: open-drain only (the debug header also drives NRST).\nBANK_BOOT0 high during a bank reset starts its ROM bootloader on SPI3."
+		(exclude_from_sim no)
+		(at 220.98 217.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ddbca178-4513-4f9b-9147-add431e58e70")
 	)
 	(symbol
 		(lib_id "Device:C")

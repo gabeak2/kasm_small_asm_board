@@ -56,7 +56,9 @@ TDC / eddy-current sensors
 
 Current-sense ADC (14+ bits needed). Loop: about 500Hz bandwidth, 12-15kHz control (see "KASM L3 requirements" below)
 - Drawn: 200 mOhm 1206 shunt + INA181A1 (20x) = 4 mV/mA around 1.5V, then 1k + 47nF. +-300mA = 0.3V to 2.7V.
-- REF2030 per bank gives VREF+ (3.0V) and VMID (1.5V, biases every INA181). Keep the STM32 VREFBUF disabled.
+- REF2030 per bank gives VREF+ (3.0V) and VMID (1.5V, biases every INA181). No resistor at VREF+: the MCU starts in external-reference mode. Keep the STM32 VREFBUF disabled, and enable its clock (__HAL_RCC_VREF_CLK_ENABLE) before setting HIZ, or the setting is ignored.
+- 100nF on VMID at every INA181 (C..6), because H-bridge switching noise coupled into VMID on the previous board. About 2.5uF per bank; the REF2030 is stable to 10uF. No series resistor: the INA181 REF pin needs a low impedance.
+- The shunt is in line with the actuator, so the INA181 inputs step by up to 1.8V at each PWM edge. Trigger the on-chip ADC away from the edges.
 - On-chip ADCs run single-ended with averaging (not enough pins for 24 differential inputs).
 - External ADC option: 3x ADS131M08 per bank on the same ISENSE nets, internal reference, gain 1, clock from PA8 (MCO1, 8.192MHz nominal, 8.4MHz max). Plan: fit on one bank only, leave off the other two in the JLCPCB order.
 - INA181 in SC-70 (DCK) is numbered differently from SOT-23. Use the project symbol kasm_parts:INA181xDCK, NOT KiCad's Amplifier_Current:INA181.
@@ -77,6 +79,8 @@ Actuator sheets
 - Connector: one vertical 2x25 2.54mm IDC box header with latches (C9044) per bank. Actuator n uses pins 2n-1 (A) and 2n (B), neighbouring ribbon wires. Pins 49 and 50 spare. Keep 28AWG ribbon to about 1m. Maker drawing not available; footprint is KiCad's standard latched type.
 - Main MCU link: shared SPI3 bus, main MCU is master. U1: SCK PC10, MISO PC11, MOSI PC12 (33 ohm at the source on SCK and MOSI), chip selects PD0 (A), PD1 (B), PD2 (C).
 - Firmware: enable the internal pull-up on PA15 (NSS) of each actuator MCU, and drive MISO only while selected.
+- Programming the bank MCUs over Ethernet: U1 loads them through ST's ROM bootloader on SPI3 (the host link uses exactly its pins: PC10, PC11, PC12, PA15; AN2606). U1 drives BANK_BOOT0 PD5 (shared by all banks) and BANK_RST_A_N PD8, B PD9, C PD11 (open-drain only). Hold BOOT0 high, pulse one bank's reset, then send the image. Bootloader SPI: mode 0, hardware NSS, 8MHz maximum.
+- 10k pull-ups per bank for the bootloader: R1902 on PB15 (also PWM14; the bootloader ignores SPI if PB15 is low) and R1903 on PA11. Firmware: set up all PWM pins BEFORE raising DRV_SLEEP_N, because R1902 holds channel 14 on until then.
 - CSA stays for this revision, so on-chip and external ADCs can be compared on the same signal.
 
 Actuator load (TNO variable reluctance actuators). Full +-300mA is required.
